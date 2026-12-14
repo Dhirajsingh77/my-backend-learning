@@ -6,7 +6,7 @@ const  students = [
     { id: 2, name: "Aman", marks: 45 },
     { id: 3, name: "Rohit", marks: 92 }
 ];
-const text=JSON.stringify(students);
+const text=JSON.stringify(students);   //JavaScript value/object into a JSON-formatted string.
 const p=path.join(__dirname,"data","students.json")
 
 fs.writeFileSync(p,text);
