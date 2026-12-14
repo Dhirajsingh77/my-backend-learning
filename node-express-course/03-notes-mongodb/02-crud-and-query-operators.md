@@ -3,7 +3,8 @@
 ## 1. CRUD operations
 **What:** Create, read, update and delete documents.
 **Why:** Persist and retrieve individual records without rewriting JSON files.
-**Syntax:** insertOne(), insertMany(), find(), findOne(), updateOne(), updateMany(), deleteOne(), deleteMany().
+**Syntax:** 
+   -insertOne(), insertMany(), find(), findOne(), updateOne(), updateMany(), deleteOne(), deleteMany().
 **Example:** `db.books.updateOne({title:"Advanced Node.js"}, {$set:{price:800}})`
 **My mistakes:** Used deprecated update() instead of updateOne(). Reopened mongosh and inserted records into test instead of bookstore. Check current database with db and switch using use bookstore when appropriate. find() returns a cursor; findOne() returns a matching document or null.
 
