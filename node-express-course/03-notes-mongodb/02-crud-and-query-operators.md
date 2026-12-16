@@ -47,16 +47,16 @@ Example output (the actual ObjectId will differ):
 - **acknowledged:** Whether the server acknowledged the write.
 - **insertedId:** ID of the newly inserted document.
   
-- ** WE ALSO INSERT FIELD AS ARRAY OR NESTED DOC.
+- ** WE ALSO INSERT FIELD, AS ARRAY OR NESTED DOC.
   ```js
-  {
+  
   db.books.insertOne({
     title: "Node.js Basics",
     subject:["history","math","science"],
     address:{
               vill:"babhni",
               city:"bodhgaya"}})
-  }
+  
 
 
 ### insertMany()
