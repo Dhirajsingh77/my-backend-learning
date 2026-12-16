@@ -132,8 +132,8 @@ Updates one matching document.
  
 ```js
 db.books.updateOne(
-    { price: {$exists:false} }, // filter those docs , doesnt have price field
-    { $set: { price:500 } }
+    { title: "Advanced Node.js" },
+    { $set: { price: 800 } }
 )
 ```
 
@@ -154,8 +154,8 @@ Updates all matching documents.
 
 ```js
 db.books.updateMany(
-    { available: false },
-    { $set: { available: true } }
+    { price: {$exists:false} }, // filter those docs , doesnt have price field
+    { $set: { price:500 } }
 )
 ```
 
