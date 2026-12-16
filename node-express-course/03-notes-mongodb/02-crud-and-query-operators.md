@@ -55,8 +55,7 @@ Example output (the actual ObjectId will differ):
     subject:["history","math","science"],
     address:{
               vill:"babhni",
-              city:"bodhgaya"}
-})
+              city:"bodhgaya"}})
   }
 
 
