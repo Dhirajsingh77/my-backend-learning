@@ -81,9 +81,17 @@ The result contains acknowledged and insertedIds.
 ### find()
 
 Returns a cursor for all matching documents.
-** find({query},{projection})
-** query --> return all matching document , ## if it empty then return all doc.
-projection --> it will show only desire field of document {_id:false,name:true}
+
+**Syntax:**
+
+```js
+db.collection.find(query, projection)
+```
+
+- **Query:** Specifies which documents to retrieve. An empty query (`{}`) matches all documents.
+- **Projection:** Specifies which fields to include or exclude in the returned documents. For example, `{ _id: false, name: true }` includes `name` and excludes `_id`.
+
+**Examples:**
 
 ```js
 db.books.find()
