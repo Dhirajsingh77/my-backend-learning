@@ -132,8 +132,8 @@ Updates one matching document.
  
 ```js
 db.books.updateOne(
-    { title: "Advanced Node.js" },
-    { $set: { price: 800 } }
+    { price: {$exists:false} }, // filter those docs , doesnt have price field
+    { $set: { price:500 } }
 )
 ```
 
