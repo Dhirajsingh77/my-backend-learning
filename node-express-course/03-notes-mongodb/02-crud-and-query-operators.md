@@ -124,8 +124,10 @@ A cursor allows results to be retrieved in batches rather than requiring the ent
 
 Updates one matching document.
 
-updateOne(filter,update)      
+`updateOne(filter,update)`    
+
  $set:      to make an update
+ 
  $unset:    to remove update
  
 ```js
