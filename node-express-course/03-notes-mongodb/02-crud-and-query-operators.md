@@ -85,7 +85,7 @@ Returns a cursor for all matching documents.
 **Syntax:**
 
 ```js
-db.collection.find(query, projection)
+db.collection.find({query}, {projection})
 ```
 
 - **Query:** Specifies which documents to retrieve. An empty query (`{}`) matches all documents.
